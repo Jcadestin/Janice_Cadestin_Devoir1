@@ -1,0 +1,25 @@
+CSS
+.container{
+    display:flex;
+}
+
+.left-section{
+    width:50%;
+}
+
+.right-section{
+    width:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/*.right-section img{
+    max-width: 100%;
+    height: auto;
+}*/
+.right-section img{
+    width: 400px;
+    height: auto;
+    border:1px solid black;
+}
